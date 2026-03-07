@@ -43,3 +43,4 @@ database/
 package.json
 README.md
 ```
+## Postman Tests link: https://nguyen-ekko-4110423.postman.co/workspace/Ekko-Nguyen's-Workspace~3e63061b-f179-44ba-8e4f-e1de8950bbe9/collection/52611259-8d3ea07f-e77b-4136-81c9-28bb48a43408?action=share&source=copy-link&creator=52611259
